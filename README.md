@@ -121,4 +121,4 @@ where:
 - $\mu$ is equal to the ratio of the refractive indices $n_1$ and $n_2$, i.e., $\mu$ = $\frac{n_1}{n_2}$
 - $c_1$ = $-\hat{n}\cdot \hat{i}$
 
-If the term within the square root in the equation is negative, then total internal reflection will take place instead of refraction.
+If the term within the square root in the equation is negative (i.e. $1 - c^{2}_{1} < 0$), then total internal reflection will take place instead of refraction.
