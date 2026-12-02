@@ -17,7 +17,7 @@ This project was developed using the Roblox API, which provides a 3D rendering e
 
 ## Known Limitations
 
-This project has a few limitations and is prone to unexpected behaviour. Notably:
+This project was a lot more ambitious than my previous projects. It's much more complex, and as a result, has a few limitations, partly due to my current programming abilities and mathematical knowledge. Listed below are the known limitations of the program:
 
 - Total internal reflection may behave unexpectedly with complex geometry
 - The speed of light may not return to $c$ when light transitions back into air or vacuum. This is due to limitations in how the program represents media
