@@ -53,7 +53,7 @@ $$
 
 where $v$ is the speed of light in that medium.
 
-> ![NOTE]
+> [!NOTE]
 > The program uses a speed of light which is scaled down by a factor of $10^7$ to make the propagation of light visible during the simulation.
 
 ---
