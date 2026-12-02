@@ -45,9 +45,11 @@ where $\angle i$ is the angle of incidence and $\angle r$ is the angle of reflec
 
 ### Propagation of Light
 
-The speed of light in a vacuum ($c$) is 299,792,458 $ms^{-1}$. For a given medium of refractive index $n$, the speed of light $v$ in that medium is:
+The speed of light in a vacuum ($c$) is 299,792,458 m$s^{-1}$. For a given medium of refractive index $n$, the speed of light $v$ in that medium is:
 
-$v = \frac{c}{n}$
+$$
+v = \frac{c}{n}
+$$
 
 ---
 
