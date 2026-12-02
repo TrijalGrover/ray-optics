@@ -13,6 +13,7 @@ This project was developed using the Roblox API, which provides a 3D rendering e
 - Propagation of light
 - Reflection of light
 - Refraction of light using Snell's law in its vector form
+- Total internal reflection of light
 - Wavelength to colour conversion using the Bruton algorithm
 
 ## Known Limitations
