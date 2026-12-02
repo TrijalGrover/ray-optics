@@ -27,6 +27,19 @@ This project was a lot more ambitious than my previous projects. It's much more 
 
 ## Theory
 
+### Propagation of Light
+
+The speed of light in a vacuum ($c$) is 299,792,458 $ms^{-1}$. The speed of light in a medium with refractive index $n$ is given by the formula:
+
+$$
+v = \frac{c}{n}
+$$
+
+where $v$ is the speed of light in that medium.
+
+> [!NOTE]
+> The program uses a speed of light which is scaled down by a factor of $10^7$ to make the propagation of light visible during the simulation.
+
 ### Law of Reflection
 
 According to the law of reflection, the angle of incidence w.r.t the normal to the surface at the point of incidence is equal to the angle of reflection w.r.t the same normal. This relationship is represented as:
@@ -40,21 +53,6 @@ where $\angle i$ is the angle of incidence and $\angle r$ is the angle of reflec
 <p align="center">
   <img src="images/reflection.png" alt="diagram">
 </p>
-
----
-
-### Propagation of Light
-
-The speed of light in a vacuum ($c$) is 299,792,458 $ms^{-1}$. The speed of light in a medium with refractive index $n$ is given by the formula:
-
-$$
-v = \frac{c}{n}
-$$
-
-where $v$ is the speed of light in that medium.
-
-> [!NOTE]
-> The program uses a speed of light which is scaled down by a factor of $10^7$ to make the propagation of light visible during the simulation.
 
 ---
 
@@ -77,6 +75,10 @@ $$
 $$
 
 where $\angle i$ is the angle of incidence, $\angle r$ is the angle of refraction, $n_1$ is the refractive index of the first medium and $n_2$ is the refractive index of the second medium.
+
+<p align="center">
+  <img src="images/refraction.png" alt="diagram">
+</p>
 
 ---
 
