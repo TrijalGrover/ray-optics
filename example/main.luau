@@ -18,6 +18,6 @@ end)
 uis.InputBegan:Connect(function(input: InputObject, gp: boolean)
 	if gp then return end
 	if input.UserInputType == Enum.UserInputType.MouseButton1 then
-		ray = rays.emit(camera.CFrame.Position, camera.CFrame.LookVector, workspace.wv.Value) 
+		ray = rays.emit(camera.CFrame.Position, camera.CFrame.LookVector, 550) 
 	end
 end)
