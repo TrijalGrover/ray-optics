@@ -1,2 +1,25 @@
-# ray-optics
+# Ray Optics Simulation
+
 A Luau program that simulates ray optics.
+
+## Overview
+
+This project simulates ray optics in Luau. It incorporates the propagation, reflection and refraction of light using Snell's law in its vector form. It also converts the wavelength of light into its corresponding colour using the Bruton algorithm.
+
+This project was developed using the Roblox API, which provides a 3D rendering engine for viewing the simulation.
+
+## Features
+
+- Propagation of light
+- Reflection of light
+- Refraction of light using Snell's law in its vector form
+- Wavelength to colour conversion using the Bruton algorithm
+
+## Known Limitations
+
+This project has a few limitations and is prone to unexpected behaviour. Notably:
+
+- Total internal reflection may behave unexpectedly with complex geometry
+- The speed of light may not return to $c$ when light transitions back into air or vacuum. This is due to limitations in how the program represents media
+- Refraction may behave unexpectedly with complex geometry
+- The program may fail to keep track of some media that light propagates through
