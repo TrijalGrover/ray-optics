@@ -43,6 +43,12 @@ where $\angle i$ is the angle of incidence and $\angle r$ is the angle of reflec
 
 ---
 
+### Propagation of Light
+
+The speed of light in a vacuum ($c$) is 299,792,458 $\frac{m}{s}$.
+
+---
+
 ### Law of Refraction
 
 Refraction is the phenomenon of bending of light as it passes obliquely from one medium to another. It is governed by Snell’s law, which states the following:
@@ -62,6 +68,8 @@ $$
 $$
 
 where $\angle i$ is the angle of incidence, $\angle r$ is the angle of refraction, $n_1$ is the refractive index of the first medium and $n_2$ is the refractive index of the second medium.
+
+---
 
 ### Total Internal Reflection
 
