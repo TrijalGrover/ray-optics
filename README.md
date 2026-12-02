@@ -146,3 +146,6 @@ If the term within the square root in the equation is negative (i.e., if $1-\mu^
 
 ### Refraction of Light
 
+<p align="center">
+  <img src="images/gif5.gif" alt="demo">
+</p>
