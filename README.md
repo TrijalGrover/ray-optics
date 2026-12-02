@@ -74,7 +74,7 @@ $$
 \frac{\sin i}{\sin r} = \frac{n_2}{n_1}
 $$
 
-At the critical angle, the angle of incidence is $\angle i_c$ and the angle of refraction is $90^\circ%. So, we get:
+At the critical angle, the angle of incidence is $\angle i_c$ and the angle of refraction is $90^\circ$. So, we get:
 
 $$
 \frac{\sin i_c}{\sin 90^\circ} = \frac{n_2}{n_1}
@@ -83,5 +83,5 @@ $$
 Since $\sin 90^\circ = 1$, we get the following expression:
 
 $$
-\sin i_c = \frac{n_2}{n_1}
+\sin i_c = \frac{n_2}{n_1} \Rightarrow i_c = \sin^{-1} \frac{n_2}{n_1}
 $$
