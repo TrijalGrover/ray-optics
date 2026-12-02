@@ -77,7 +77,7 @@ $$
 If $\angle i = \angle i_{c}\$ and the light is propagating from a optically denser to optically rarer medium, then:
 
 $$
-\frac{\sin i_c}{\sin 90} = \frac{n_2}{n_1}
+\frac{\sin i_c}{\sin 90} = \frac{n_2}{n_1} \Rightarrow \\sin i_c = \frac{n_2}{n_1}
 $$
 
 Here, since $\angle i = \angle i_{c}\$, we get $\angle r = 90^\circ$.
