@@ -34,7 +34,7 @@ $$
 \angle i = \angle r
 $$
 
-where $angle i$ is the angle of incidence and $angle r$ is the angle of reflection.
+where $\angle i$ is the angle of incidence and $\angle r$ is the angle of reflection.
 
 ---
 
