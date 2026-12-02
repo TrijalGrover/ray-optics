@@ -54,4 +54,4 @@ $$
 \frac{\sin i}{\sin r} = \frac{n_2}{n_1}
 $$
 
-where $angle i$ is the angle of incidence, $angle r$ is the angle of refraction, $n_1$ is the refractive index of the first medium and $n_2$ is the refractive index of the second medium.
+where $\angle i$ is the angle of incidence, $\angle r$ is the angle of refraction, $n_1$ is the refractive index of the first medium and $n_2$ is the refractive index of the second medium.
