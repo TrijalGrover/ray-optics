@@ -19,7 +19,7 @@ This project was developed using the Roblox API, which provides a 3D rendering e
 
 This project was a lot more ambitious than my previous projects. It's much more complex, and as a result, has a few limitations, partly due to my current programming abilities and mathematical knowledge. Listed below are the known limitations of the program:
 
-- Total internal reflection may behave unexpectedly with complex geometry
+- Total internal reflection and refraction may behave unexpectedly with complex geometry
 - The speed of light may not return to $c$ when light transitions back into air or vacuum. This is due to limitations in how the program represents media
-- Refraction may behave unexpectedly with complex geometry
+- Refraction when exiting an optical medium is not reliably supported due to limitations in the engine's raycasting system
 - The program may fail to keep track of some media that light propagates through
