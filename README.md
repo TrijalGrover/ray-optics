@@ -67,3 +67,17 @@ where $\angle i$ is the angle of incidence, $\angle r$ is the angle of refractio
 Total internal reflection occurs when light propagates from an optically denser medium to an optically rarer medium, provided that the angle of incidence at the interface is greater than the critical angle $\angle i_c$ for the pair of media.
 
 At the critical angle, the refracted ray skims along the interface, i.e., the angle of refraction is $90^\circ$ w.r.t the normal at the point of incidence.
+
+We know that Snell's law states:
+
+$$
+\frac{\sin i}{\sin r} = \frac{n_2}{n_1}
+$$
+
+If $\angle i = \angle i_{c}\$ and the light is propagating from a optically denser to optically rarer medium, then:
+
+$$
+\frac{\sin i_c}{\sin 90} = \frac{n_2}{n_1}
+$$
+
+Here, since $\angle i = \angle i_{c}\$, we get $\angle r = 90^\circ$.
