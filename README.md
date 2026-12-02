@@ -28,7 +28,7 @@ This project was a lot more ambitious than my previous projects. It's much more 
 
 ### Law of Reflection
 
-According to the law of reflection, the angle of incidence w.r.t the normal to the surface at the point of incidence is equal to the angle of reflection, w.r.t the same normal. This relationship is represented as:
+According to the law of reflection, the angle of incidence w.r.t the normal to the surface at the point of incidence is equal to the angle of reflection w.r.t the same normal. This relationship is represented as:
 
 $$
 \angle i = \angle r
