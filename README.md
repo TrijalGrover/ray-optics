@@ -4,7 +4,7 @@ A Luau program that simulates ray optics.
 
 ## Overview
 
-This project simulates ray optics in Luau. It incorporates the propagation, reflection, total internal reflection and refraction of light using Snell's law in its vector form. It also converts the wavelength of light into its corresponding colour using the Bruton algorithm.
+This project simulates ray optics in Luau. It incorporates propagation, reflection, total internal reflection and refraction of light using Snell's law in its vector form. It also converts the wavelength of light into its corresponding colour using the Bruton algorithm.
 
 This project was developed using the Roblox API, which provides a 3D rendering engine for viewing the simulation.
 
