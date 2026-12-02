@@ -74,10 +74,14 @@ $$
 \frac{\sin i}{\sin r} = \frac{n_2}{n_1}
 $$
 
-If $\angle i = \angle i_{c}\$ and the light is propagating from a optically denser to optically rarer medium, then:
+At the critical angle, the angle of incidence is $\angle i_c$ and the angle of refraction is $90^\circ%. So, we get:
 
 $$
-\frac{\sin i_c}{\sin 90^\circ} = \frac{n_2}{n_1} \Rightarrow \\sin i_c = \frac{n_2}{n_1}
+\frac{\sin i_c}{\sin 90^\circ} = \frac{n_2}{n_1}
 $$
 
-Here, since $\angle i = \angle i_{c}\$, we get $\angle r = 90^\circ$.
+Since $\sin 90^\circ = 1$, we get the following expression:
+
+$$
+\sin i_c = \frac{n_2}{n_1}
+$$
