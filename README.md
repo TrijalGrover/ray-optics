@@ -83,5 +83,5 @@ $$
 Since $\sin 90^\circ = 1$, we get the following expression:
 
 $$
-\sin i_c = \frac{n_2}{n_1} \Rightarrow i_c = \sin^{-1} \frac{n_2}{n_1}
+\sin i_c = \frac{n_2}{n_1} \Rightarrow i_c = \sin^{-1} \left( \frac{n_2}{n_1} \right)
 $$
