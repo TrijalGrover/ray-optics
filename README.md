@@ -21,7 +21,7 @@ This project was developed using the Roblox API, which provides a 3D rendering e
 This project was a lot more ambitious than my previous projects. It's much more complex, and as a result, has a few limitations, partly due to my current programming abilities, mathematical knowledge and some engine quirks. Listed below are the known limitations of the program:
 
 - Total internal reflection and refraction may behave unexpectedly with complex geometry
-- The speed of light may not return to $c$ when light transitions back into air or vacuum. This is due to limitations in how the program represents media
+- The speed of light may not return to $c$ when light transitions back into vacuum. This is due to limitations in how the program represents media
 - Refraction when exiting an optical medium is not reliably supported due to limitations in the engine's raycasting system
 - The program may fail to keep track of some media that light propagates through
 
@@ -44,7 +44,7 @@ where $v$ is the speed of light in that medium.
 
 ### Law of Reflection
 
-According to the law of reflection, the angle of incidence w.r.t the normal to the surface at the point of incidence is equal to the angle of reflection w.r.t the same normal. This relationship is represented as:
+According to the law of reflection, the angle of incidence with respect to the normal to the surface at the point of incidence is equal to the angle of reflection with respect to the same normal. This relationship is represented as:
 
 $$
 \angle i = \angle r
@@ -65,7 +65,7 @@ Refraction is the phenomenon of bending of light as it passes obliquely from one
 <table>
   <tr>
     <td>
-      The ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant for a given pair of optical media and the colour of light.
+      The ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant for a given pair of optical media and the wavelength of light.
     </td>
   </tr>
 </table>
@@ -88,7 +88,7 @@ where $\angle i$ is the angle of incidence, $\angle r$ is the angle of refractio
 
 Total internal reflection occurs when light propagates from an optically denser medium to an optically rarer medium, provided that the angle of incidence at the interface is greater than the critical angle $\angle i_c$ for the pair of media.
 
-At the critical angle, the refracted ray skims along the interface, i.e., the angle of refraction is $90^\circ$ w.r.t the normal at the point of incidence.
+At the critical angle, the refracted ray skims along the interface, i.e., the angle of refraction is $90^\circ$ with respect to the normal at the point of incidence.
 
 We know that Snell's law states:
 
@@ -107,6 +107,13 @@ Since $\sin 90^\circ = 1$, we get the following expression:
 $$
 \sin i_c = \frac{n_2}{n_1} \Rightarrow i_c = \sin^{-1} \left( \frac{n_2}{n_1} \right)
 $$
+
+<p align="center">
+  <img src="images/tir.png" alt="diagram">
+</p>
+
+> [!NOTE]
+> For total internal reflection to take place, $n_1 > n_2$.
 
 ---
 
