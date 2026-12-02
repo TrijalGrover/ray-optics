@@ -40,6 +40,8 @@ where $v$ is the speed of light in that medium.
 > [!NOTE]
 > The program uses a speed of light which is scaled down by a factor of $10^7$ to make the propagation of light visible during the simulation.
 
+---
+
 ### Law of Reflection
 
 According to the law of reflection, the angle of incidence w.r.t the normal to the surface at the point of incidence is equal to the angle of reflection w.r.t the same normal. This relationship is represented as:
