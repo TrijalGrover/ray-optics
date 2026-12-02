@@ -120,3 +120,5 @@ where:
 - $\hat{n}$ is the unit vector representing the normal at the point of incidence. It is directed away from the incident ray
 - $\mu$ is equal to the ratio of the refractive indices $n_1$ and $n_2$, i.e., $\mu$ = $\frac{n_1}{n_2}$
 - $c_1$ = $-\hat{n}\cdot \hat{i}$
+
+If the square root term in the equation is negative, then total internal reflection will take place instead of refraction.
