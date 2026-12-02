@@ -36,6 +36,8 @@ $$
 
 where $angle i$ is the angle of incidence and $angle r$ is the angle of reflection.
 
+---
+
 ### Law of Refraction
 
 Refraction is the phenomenon of bending of light as it passes obliquely from one medium to another. It is governed by Snell’s law, which states the following:
