@@ -103,3 +103,13 @@ Since $\sin 90^\circ = 1$, we get the following expression:
 $$
 \sin i_c = \frac{n_2}{n_1} \Rightarrow i_c = \sin^{-1} \left( \frac{n_2}{n_1} \right)
 $$
+
+---
+
+### Vector Form of Snell's Law
+
+The direction of a refracted ray can be calculated by using the vector form of Snell's law, written below:
+
+$$
+\hat{r} =  \mu\hat{i} + (\mu c_{1} - \sqrt{1-\mu^2 (1 - c^{2}_{1})})\hat{n}
+$$
