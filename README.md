@@ -113,3 +113,10 @@ The direction of a refracted ray can be calculated by using the vector form of S
 $$
 \hat{r} =  \mu\hat{i} + (\mu c_{1} - \sqrt{1-\mu^2 (1 - c^{2}_{1})})\hat{n}
 $$
+
+where:
+- $\hat{r}$ is the unit vector along the direction of the refracted ray
+- $\hat{i}$ is the unit vector along the direction of the incident ray
+- $\hat{n}$ is the unit representing the normal at the point of incidence. It is directed away from the incident ray
+- $\mu$ is equal to the ratio of the refractive indices $n_1$ and $n_2$, i.e., $\mu$ = $\frac{n_1}{n_2}$
+- $c_1$ = $-\hat{n}\cdot \hat{i}$
