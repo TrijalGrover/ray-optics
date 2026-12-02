@@ -66,4 +66,4 @@ where $\angle i$ is the angle of incidence, $\angle r$ is the angle of refractio
 
 Total internal reflection occurs when light propagates from an optically denser medium to an optically rarer medium, provided that the angle of incidence at the interface is greater than the critical angle $\angle i_c$ for the pair of media.
 
-[!
+When total internal reflection occurs, the reflected ray skims along the interface, i.e, $\angle r = 90^\circ$ w.r.t the normal at the point of incidence.
