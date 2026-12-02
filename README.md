@@ -149,3 +149,11 @@ If the term within the square root in the equation is negative (i.e., if $1-\mu^
 <p align="center">
   <img src="images/gif5.gif" alt="demo">
 </p>
+
+---
+
+### Total Internal Reflection
+
+<p align="center">
+  <img src="images/gif7.gif" alt="demo">
+</p>
