@@ -133,3 +133,16 @@ where:
 - $c_1$ = $-\hat{n}\cdot \hat{i}$
 
 If the term within the square root in the equation is negative (i.e., if $1-\mu^2 (1 - c^{2}_{1}) < 0$), then total internal reflection will take place instead of refraction.
+
+## Demonstration
+
+### Reflection of Light
+
+<p align="center">
+  <img src="images/gif4.gif" alt="demo">
+</p>
+
+---
+
+### Refraction of Light
+
