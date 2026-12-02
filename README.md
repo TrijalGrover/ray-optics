@@ -23,3 +23,9 @@ This project was a lot more ambitious than my previous projects. It's much more 
 - The speed of light may not return to $c$ when light transitions back into air or vacuum. This is due to limitations in how the program represents media
 - Refraction when exiting an optical medium is not reliably supported due to limitations in the engine's raycasting system
 - The program may fail to keep track of some media that light propagates through
+
+## Theory
+
+### Law of Reflection
+
+As per the law of reflection, the angle of incidence w.r.t the normal to the surface at the point of incidence is equal to the angle of reflection w.r.t the normal to the surface at the point of incidence, i.e., $\angle i = \angle r$
