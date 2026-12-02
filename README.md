@@ -41,7 +41,7 @@ Refraction is the phenomenon of bending of light as it passes obliquely from one
 <table>
   <tr>
     <td>
-      <strong>The ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant, known as the refractive index, which depends on the pair of optical media and the colour of light.</strong>
+      The ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant, known as the refractive index, which depends on the pair of optical media and the colour of light.
     </td>
   </tr>
 </table>
