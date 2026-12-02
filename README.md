@@ -51,5 +51,5 @@ Refraction is the phenomenon of bending of light as it passes obliquely from one
 This gives us the relationship:
 
 $$
-\frac{\sin i}}{\sin r} = frac{n_2}{n_1}
+\frac{\sin i}{\sin r} = frac{n_2}{n_1}
 $$
