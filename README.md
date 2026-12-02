@@ -117,6 +117,6 @@ $$
 where:
 - $\hat{r}$ is the unit vector along the direction of the refracted ray
 - $\hat{i}$ is the unit vector along the direction of the incident ray
-- $\hat{n}$ is the unit representing the normal at the point of incidence. It is directed away from the incident ray
+- $\hat{n}$ is the unit vector representing the normal at the point of incidence. It is directed away from the incident ray
 - $\mu$ is equal to the ratio of the refractive indices $n_1$ and $n_2$, i.e., $\mu$ = $\frac{n_1}{n_2}$
 - $c_1$ = $-\hat{n}\cdot \hat{i}$
