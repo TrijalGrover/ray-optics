@@ -36,6 +36,10 @@ $$
 
 where $\angle i$ is the angle of incidence and $\angle r$ is the angle of reflection.
 
+<p align="center">
+  <img src="images/reflection.png" alt="diagram">
+</p>
+
 ---
 
 ### Law of Refraction
@@ -57,3 +61,9 @@ $$
 $$
 
 where $\angle i$ is the angle of incidence, $\angle r$ is the angle of refraction, $n_1$ is the refractive index of the first medium and $n_2$ is the refractive index of the second medium.
+
+### Total Internal Reflection
+
+Total internal reflection occurs when light propagates from an optically denser medium to an optically rarer medium, provided that the angle of incidence at the interface is greater than the critical angle $\angle i_c$ for the pair of media.
+
+[!
